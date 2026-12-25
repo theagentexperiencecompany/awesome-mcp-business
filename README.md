@@ -46,10 +46,6 @@ Testing, evaluations, analytics, observability and business outcomes.
 - [PostHog MCP Analytics](https://posthog.com/docs/mcp-analytics) - Tool usage, sessions, agent intent, failures, and missing capabilities; see its [public leaderboard](https://posthog.com/mcp/leaderboard).
 - [AgentCat](https://agentcat.com/) - MCP session tracing, usage analytics, and error investigation.
 - [LSquare](https://lsquare.io) - Conversion funnels and MCP optimization for business outcomes.
-- [Langfuse](https://langfuse.com/docs/observability/features/mcp-tracing) - MCP tool-call tracing, latency, and errors.
-- [LangSmith](https://docs.langchain.com/langsmith/trace-with-mcp) - Production tracing, reliability monitoring, and tool-quality evaluations.
-- [Braintrust](https://docs.braintrust.dev/integrations/sdk-integrations/mcp-sdk) - MCP tracing and evaluations.
-- [Arize Phoenix](https://arize.com/docs/phoenix/integrations/agent-frameworks/mcp) - OpenTelemetry tracing across MCP clients and servers.
 
 ## Distribute
 
